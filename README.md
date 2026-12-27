@@ -92,6 +92,21 @@ Java payroll demo using one `Employee[]` loop for salaried, hourly, commission, 
 ## Why `Employee[]` prints the right role
 The array type just sets the compile-time ceiling; each slot still holds a real subclass object on the heap. At run time, `println` -> `toString()` -> `getRole()` dispatches to that object's override (`"Intern"`, `"Hourly"`, `"Commission"`, or `"Salaried"`).
 
+### question 4 Abstraction
+# Faculty Notification System
+
+Sends SMS, email, and push alerts through a single `NotificationService` that only knows about `Notification` and `Schedulable`.
+
+## Trying `new Notification(...)`
+
+If you add `Notification n = new Notification("test", "hello");` inside `main`, `javac` fails with:
+
+```text
+NotificationTest.java:5: error: Notification is abstract; cannot be instantiated
+        Notification n = new Notification("test", "hello");
+                         ^
+1 error
+
 ## AI use
 
 I used AI (Gemini and Claude) to guide me through the work with the steps and help me correct README mistakes. Claude also arranged this README from my answers and output.
