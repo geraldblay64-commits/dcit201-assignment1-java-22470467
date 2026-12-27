@@ -1,5 +1,3 @@
-# dcit201-assignment1-java--22470467-
-
 # DCIT 201 Assignment 1 (Java)
 
 Name: Gerald Blay Ebo
@@ -60,7 +58,10 @@ java VehicleTest
 ### Output
 
 ```
-[PASTE YOUR VehicleTest OUTPUT]
+[Reg: GR-1234-24 | Capacity: 15 | Route: Circle - Madina | 20km Fare: GHS 21.00
+Reg: GW-4410-23 | Capacity: 4 | A/C: Yes | 20km Fare: GHS 48.00
+Reg: GT-8821-25 | Capacity: 45 | Company: STC | 20km Fare: GHS 60.00
+Reg: GE-9002-26 | Capacity: 36 | Company: VIP Jeoun | Wi-Fi: Yes | 20km Fare: GHS 105.00]
 ```
 
 ### Class hierarchy
@@ -72,7 +73,11 @@ java VehicleTest
 ### Compiler error when Taxi overrides getRegistrationNumber()
 
 ```
-[PASTE THE ERROR FROM YOUR OWN TERMINAL]
+[Taxi.java:22: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber() {
+                  ^
+  overridden method is final
+1 error]
 ```
 
 [EXPLAIN IT IN YOUR OWN WORDS]
