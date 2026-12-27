@@ -80,7 +80,17 @@ Reg: GE-9002-26 | Capacity: 36 | Company: VIP Jeoun | Wi-Fi: Yes | 20km Fare: GH
 1 error]
 ```
 
-[EXPLAIN IT IN YOUR OWN WORDS]
+### question 3 Polymorphism
+# Department Payroll System
+
+Java payroll demo using one `Employee[]` loop for salaried, hourly, commission, and intern staff.
+
+## Polymorphism
+- **Compile-time:** Overloaded `Payroll.calculateBonus` methods—Java picks which one to run from the arguments you pass.
+- **Run-time:** Overridden `calculatePay()`, `getRole()`, and `toString()`. Because `Employee.toString()` calls `getRole()` and `calculatePay()`, subclasses plug in their own values automatically.
+
+## Why `Employee[]` prints the right role
+The array type just sets the compile-time ceiling; each slot still holds a real subclass object on the heap. At run time, `println` -> `toString()` -> `getRole()` dispatches to that object's override (`"Intern"`, `"Hourly"`, `"Commission"`, or `"Salaried"`).
 
 ## AI use
 
